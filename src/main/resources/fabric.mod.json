@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "catastrophes",
+  "version": "${version}",
+  "name": "Cataclysm",
+  "description": "Spectacular natural and nuclear disasters with custom rendering, launched by command or with the Cataclysm Wand: meteor, tsunami, hurricane, nuclear bomb, earthquake, nuclear meltdown.",
+  "authors": ["Noxant Games"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": { "main": ["com.noxantgames.catastrophes.CatastrophesMod"], "client": ["com.noxantgames.catastrophes.client.CatastrophesClient"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": ">=1.21 <1.21.2", "java": ">=21", "fabric-api": "*" }
+}

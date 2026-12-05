@@ -1,0 +1,1 @@
+Déposez ici vos PNG (firea.png, smokea.png = atlas 4x4 ; glow.png, beam.png, ring.png, rays.png, wave.png, storm.png, cloudt.png).
